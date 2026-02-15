@@ -1,0 +1,7 @@
+Search the internet to learn what happens when you try to reference a non-existing key in a dictionary. What type error is encountered? How can that be avoided?
+When you try to reference a non-existing key in a dictionary it will crash and raise a KeyError. To avoid this I found 5 methods:
+1. Using my_git.get("key") instead of brackets. Using this makes it so that if the key is missing it returns none instead of raising an error.
+2. You can use if "key" in my_dict: statement to check if the key exists before accessing it.
+3. You can use Try-Except block. try to access the key and catch the error if it fails.
+4. Use the collections.defaultdict class to automatically provide a default value whenever a nonexistent key is accessed.
+5. Lastly you could use .setdefault() method to retrieve a value if the key exists. otherwise it inserts the key with a specified default value and returns that value.
